@@ -28,18 +28,14 @@ Each algorithm is implemented in both 2D and 3D versions with real-time visualiz
 ### Perceptron
 - **2D Version** (`Perceptron.py`) - Basic procedural implementation
 - <img width="743" height="822" alt="image" src="https://github.com/user-attachments/assets/2d232b4e-5266-45d2-9871-0e0622ca6f19" />
-
 - **2D OOP Version** (`Perceptron_OOP.py`) - Object-oriented implementation
 - **3D Version** (`Perceptron_3D.py`) - Extended to three dimensions
 <img width="790" height="672" alt="image" src="https://github.com/user-attachments/assets/40ab1e69-b396-4d72-baf5-798cd8c3062f" />
-
 ### Support Vector Machine (SVM)
 - **2D Version** (`SVM.py`) - Linear SVM with margin visualization
 - <img width="743" height="823" alt="image" src="https://github.com/user-attachments/assets/9a174b5f-396d-47cc-8a7c-742e5895cab7" />
-
 - **3D Version** (`SVM_3D.py`) - Linear SVM in three-dimensional space
-![Uploading image.png…]()
-
+<img width="988" height="945" alt="image" src="https://github.com/user-attachments/assets/0321aaad-6ee0-490c-98cf-b43aaa775b53" />
 ## 📦 Requirements
 
 - Python 3.6+
