@@ -27,8 +27,8 @@ def draw_svm_3d(X_pos, X_neg, w, margin, sv, title="Linear SVM — 3D"):
     fig = plt.figure(figsize=(8, 7))
     ax = fig.add_subplot(111, projection='3d')
 
-    ax.scatter(X_pos[:,0], X_pos[:,1], X_pos[:,2], c='r', marker='o', label='Positive (+1)', alpha=0.9)
-    ax.scatter(X_neg[:,0], X_neg[:,1], X_neg[:,2], c='b', marker='s', label='Negative (-1)', alpha=0.9)
+    ax.scatter(X_pos[:,0], X_pos[:,1], X_pos[:,2], c='r', marker='o', alpha=0.9)
+    ax.scatter(X_neg[:,0], X_neg[:,1], X_neg[:,2], c='b', marker='s', alpha=0.9)
 
 
     ax.scatter(sv[:,0], sv[:,1], sv[:,2], s=140, facecolors='none', edgecolors='k', linewidths=1.5, label='Support Vectors')

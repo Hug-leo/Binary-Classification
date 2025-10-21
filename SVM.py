@@ -28,8 +28,8 @@ def draw_svm(xr, yr, xb, yb, w, margin, sv,
              title="SVM — Max-margin separator",
              styler="ro", styleb="bs"):
     plt.figure(figsize=(6, 6))
-    plt.plot(xr, yr, styler, label="Red (+1)")
-    plt.plot(xb, yb, styleb, label="Blue (−1)")
+    plt.plot(xr, yr, styler)
+    plt.plot(xb, yb, styleb)
 
     b, w1, w2 = w
 
@@ -38,18 +38,18 @@ def draw_svm(xr, yr, xb, yb, w, margin, sv,
         x0  = -b / w1
         x_p = -(b - 1.0) / w1
         x_n = -(b + 1.0) / w1
-        plt.axvline(x=x0,  linestyle='-',  label="Boundary")
-        plt.axvline(x=x_p, linestyle='--', label="+1 margin")
-        plt.axvline(x=x_n, linestyle='--', label="-1 margin")
+        plt.axvline(x=x0,  linestyle='-')
+        plt.axvline(x=x_p, linestyle='--')
+        plt.axvline(x=x_n, linestyle='--')
     else:
 
         xs = np.linspace(min(xr+xb)-1, max(xr+xb)+1, 200)
         y0   = -(w1/w2)*xs - (b/w2)
         ypos = -(w1/w2)*xs - ((b - 1.0)/w2)
         yneg = -(w1/w2)*xs - ((b + 1.0)/w2)
-        plt.plot(xs, y0,  'g-',  label="Boundary")
-        plt.plot(xs, ypos,'k--', label="+1 margin")
-        plt.plot(xs, yneg,'k--', label="-1 margin")
+        plt.plot(xs, y0,  'g-')
+        plt.plot(xs, ypos,'k--')
+        plt.plot(xs, yneg,'k--')
 
 
     svx, svy = sv
